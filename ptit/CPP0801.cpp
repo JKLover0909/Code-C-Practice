@@ -3,7 +3,7 @@
 using namespace std;
 int main(){
 	ifstream in ; long long sum=0;
-	in.open("C:\\Users\\Admin\\OneDrive - ptit.edu.vn\\Documents\\THCS\\DATA.TXT");
+	in.open("DATA.txt"); // chay tu thu muc ptit/ (DATA.txt nam canh file nay)
 	ofstream out {"PTIT.in"};
 	if (in.is_open()){
 		string line;
